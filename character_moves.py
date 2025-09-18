@@ -16,12 +16,13 @@ def move_right():
     print('Moving right')
     for y in range(550, 35, -5):
         draw_boy(785, y)
-
     pass
 
 
 def move_bottom():
     print('Moving bottom')
+    for x in range(785, 0, -5):
+        draw_boy(x, 35)
     pass
 
 
@@ -32,8 +33,8 @@ def move_left():
 
 def move_rectangle():
     print("Move Rectangle")
-    move_top()
-    move_right()
+    # move_top()
+    # move_right()
     move_bottom()
     move_left()
     pass
