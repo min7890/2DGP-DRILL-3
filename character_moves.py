@@ -63,8 +63,8 @@ def move_left_diagonal():
     print("Move Left Diagonal")
     y = 35
     for x in range(5, 400, 5):
-        y += 5
         draw_boy(x, y)
+        y += 5
     pass
 
 
@@ -72,15 +72,15 @@ def move_right_diagonal():
     print("Move Right Diagonal")
     y = 435
     for x in range(400, 785, 5):
-        y -= 5
         draw_boy(x, y)
+        y -= 5
     pass
 
 
 def move_triangle():
     print("Move Triangle")
-    # move_bottom()
-    # move_left_diagonal()
+    move_bottom()
+    move_left_diagonal()
     move_right_diagonal()
 
     pass
